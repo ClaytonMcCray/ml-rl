@@ -1,0 +1,23 @@
+name: ml-rl
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - torch==2.14.1+cu126
+      - torchvision==0.29.1+cu126
+      - gymnasium==1.4.0
+      - ale-py>=0.11
+      - opencv-python-headless
+      - matplotlib
+      - numpy
+      - tqdm
+      - ipykernel
+      - ipywidgets
+      - imageio
+      - imageio-ffmpeg
+      - jupyterlab
+      - nbformat
